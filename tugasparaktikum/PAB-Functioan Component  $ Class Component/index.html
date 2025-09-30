@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengenalan React Tingkat Dasar - Counter</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 50px;">
+  <h1>Pengenalan React Tingkat Dasar</h1>
+  <h2>Counter App</h2>
+
+  <label>Pilih Versi: </label>
+  <select id="version-select" style="margin-bottom: 20px; padding: 5px;">
+    <option value="functional">Functional Component</option>
+    <option value="class">Class Component</option>
+  </select>
+
+  <div id="root"></div>
+
+  <!-- React & Babel -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Import Logic -->
+  <script type="text/babel" src="app.js"></script>
+</body>
+</html>
